@@ -106,7 +106,7 @@ function Home() {
             <Body>
                 <Block>
                     <b>Welcome to my (small) slice of the internet!</b> I'm a recent Computer Science alumni from the <Linked href="https://uwaterloo.ca/" target="_blank">University of Waterloo</Linked>.
-                     I'm currently working as a software engineer at <Linked href={"https://www.linkedin.com/company/stubhub/"} target="_blank">StubHub</Linked> in Los Angeles, California on the Performer team.
+                     {/* I'm currently working as a software engineer at <Linked href={"https://www.linkedin.com/company/stubhub/"} target="_blank">StubHub</Linked> in Los Angeles, California on the Performer team. */}
                 </Block>
                 <Block>
                     <List description="Previously, I..." items={internships} />
