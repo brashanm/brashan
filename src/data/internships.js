@@ -19,7 +19,7 @@ const internships = [
         link: "https://www.linkedin.com/company/ttd-kicks/",
     },
     {
-        description: "made learning fun as a software developer intern@",
+        description: "made learning fun as a software developer intern @",
         company: "TutorBright",
         emoji: <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="30" height="30" />,
         link: "https://www.linkedin.com/company/tutorbright/",
